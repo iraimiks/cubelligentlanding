@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cubelligent · automatizācija un digitalizācija mazajiem uzņēmumiem</title>
+  <!-- Tailwind CSS v4 (alpha) via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.0.0-alpha.19/dist/index.min.js"></script>
+  <style>
+    @view-transition { navigation: auto; }
+    .bg-grid {
+      background-image: url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cg fill="%239C92AC" fill-opacity="0.04"%3E%3Cpath d="M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased leading-relaxed">
+
+  <!-- fona raksts -->
+  <div class="fixed inset-0 -z-10 bg-grid opacity-40 pointer-events-none"></div>
+
+  <!-- galvene / navigācija -->
+  <header class="border-b border-slate-200 bg-white/70 backdrop-blur-sm sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between flex-wrap gap-4">
+      <div class="flex items-center gap-2">
+        <div class="size-8 bg-indigo-600 rounded-xl flex items-center justify-center text-white text-lg font-bold shadow-sm">F</div>
+        <span class="font-semibold text-xl tracking-tight text-slate-800">Flow<span class="text-indigo-600">Pilot</span></span>
+      </div>
+      <nav class="flex gap-6 text-sm font-medium text-slate-600">
+        <a href="#ka" class="hover:text-indigo-600 transition">Kā tas darbojas</a>
+        <a href="#ieguvumi" class="hover:text-indigo-600 transition">Ieguvumi</a>
+        <a href="#kontakti" class="hover:text-indigo-600 transition">Kontakti</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- galvenais saturs -->
+  <main class="max-w-6xl mx-auto px-5 sm:px-8 py-12 md:py-16">
+
+    <!-- sākuma sadaļa -->
+    <section class="grid md:grid-cols-2 gap-12 items-center mb-28">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-balance">
+          Automatizē un digitalizē<br> savu <span class="text-indigo-600 bg-indigo-50 px-2 rounded-2xl inline-block rotate-[-1deg]">mazo uzņēmumu</span>
+        </h1>
+        <p class="text-lg text-slate-600 mt-6 max-w-lg">
+          Pārtrauc tērēt laiku manuālām Excel tabulām un papīra kaudzēm. Mēs palīdzam sakārtot rēķinus, krājumus, klientu pierakstus un datus – lai tu vari fokusēties uz svarīgāko.
+        </p>
+        <div class="flex flex-wrap gap-4 mt-8">
+          <a href="#kontakti" class="bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold shadow-md hover:bg-indigo-700 transition flex items-center gap-2">
+            <span>📞</span> Piesaki bezmaksas konsultāciju
+          </a>
+          <a href="#ka" class="bg-white border border-slate-300 text-slate-700 px-6 py-3 rounded-xl font-semibold hover:border-indigo-300 hover:text-indigo-600 transition flex items-center gap-2 shadow-sm">
+            <span>⚙️</span> Uzzini, kā
+          </a>
+        </div>
+        <div class="flex items-center gap-5 mt-10 text-sm text-slate-500">
+          <span class="flex items-center gap-1">✅ bez programmēšanas</span>
+          <span class="size-1.5 bg-slate-300 rounded-full"></span>
+          <span class="flex items-center gap-1">📱 pielāgots mazajiem uzņēmumiem</span>
+        </div>
+      </div>
+      <div class="bg-gradient-to-br from-indigo-50 to-slate-100 rounded-3xl p-6 shadow-lg border border-slate-200/80">
+        <!-- vizuāls panelis -->
+        <div class="bg-white rounded-2xl shadow-sm p-5 border border-slate-100">
+          <div class="flex justify-between items-center border-b border-slate-100 pb-3">
+            <div class="flex gap-1.5">
+              <div class="size-3 bg-rose-300 rounded-full"></div>
+              <div class="size-3 bg-amber-300 rounded-full"></div>
+              <div class="size-3 bg-emerald-300 rounded-full"></div>
+            </div>
+            <span class="text-xs text-indigo-600 font-mono bg-indigo-50 px-3 py-1 rounded-full">panelis</span>
+          </div>
+          <!-- automatizācijas kartītes -->
+          <div class="grid grid-cols-2 gap-3 mt-4">
+            <div class="bg-indigo-50/50 p-3 rounded-xl border border-indigo-100">
+              <span class="block text-lg mb-1">🧾</span>
+              <span class="font-medium text-sm">Rēķini</span>
+              <span class="text-xs text-slate-500">nosūtās automātiski</span>
+            </div>
+            <div class="bg-emerald-50/50 p-3 rounded-xl border border-emerald-100">
+              <span class="block text-lg mb-1">📦</span>
+              <span class="font-medium text-sm">Preces</span>
+              <span class="text-xs text-slate-500">brīdinājums par mazu atlikumu</span>
+            </div>
+            <div class="bg-amber-50/50 p-3 rounded-xl border border-amber-100">
+              <span class="block text-lg mb-1">📆</span>
+              <span class="font-medium text-sm">Pieraksti</span>
+              <span class="text-xs text-slate-500">sinhronizēti</span>
+            </div>
+            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
+              <span class="block text-lg mb-1">📊</span>
+              <span class="font-medium text-sm">Atskaites</span>
+              <span class="text-xs text-slate-500">katru dienu</span>
+            </div>
+          </div>
+          <div class="mt-4 h-2 w-full bg-slate-100 rounded-full overflow-hidden">
+            <div class="w-3/4 h-full bg-indigo-400 rounded-full"></div>
+          </div>
+          <p class="text-xs text-slate-400 mt-2">automatizācijas līmenis ↑ 84%</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- kā tas darbojas (vienkārši soļi) -->
+    <section id="ka" class="scroll-mt-20 mb-28">
+      <div class="text-center mb-12">
+        <span class="text-indigo-600 font-semibold tracking-wider text-sm bg-indigo-50 px-4 py-1.5 rounded-full">vienkāršs process</span>
+        <h2 class="text-3xl md:text-4xl font-bold mt-4">No haosa uz skaidrību 3 soļos</h2>
+      </div>
+      <div class="grid sm:grid-cols-3 gap-8">
+        <div class="bg-white/70 backdrop-blur-sm p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+          <span class="text-4xl bg-indigo-100 size-14 flex items-center justify-center rounded-2xl text-indigo-700 mb-4">🔍</span>
+          <h3 class="text-xl font-bold">1. Izpēte</h3>
+          <p class="text-slate-600 mt-2">Izpētām tavus pašreizējos procesus – papīrus, Excel, nesakārtotas mapes – un atrodam ātrās automatizācijas iespējas.</p>
+        </div>
+        <div class="bg-white/70 backdrop-blur-sm p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+          <span class="text-4xl bg-indigo-100 size-14 flex items-center justify-center rounded-2xl text-indigo-700 mb-4">⚡</span>
+          <h3 class="text-xl font-bold">2. Savieno un automatizē</h3>
+          <p class="text-slate-600 mt-2">Iestatām ērti lietojamus rīkus (bez apmācības). Rēķini, atgādinājumi, klientu bāze – viss sinhronizēts.</p>
+        </div>
+        <div class="bg-white/70 backdrop-blur-sm p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+          <span class="text-4xl bg-indigo-100 size-14 flex items-center justify-center rounded-2xl text-indigo-700 mb-4">📈</span>
+          <h3 class="text-xl font-bold">3. Izaugsme</h3>
+          <p class="text-slate-600 mt-2">Atgūsti stundas katru nedēļu. Mēs esam blakus, lai veiktu izmaiņas un tu turpinātu attīstīties.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ieguvumi / sociālais pierādījums -->
+    <section id="ieguvumi" class="scroll-mt-20 mb-28 bg-white/50 rounded-3xl p-8 md:p-12 border border-slate-200 shadow-inner">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <span class="text-indigo-600 font-semibold text-sm bg-indigo-100 px-3 py-1 rounded-full">kāpēc mazie uzņēmumi mūs mīl</span>
+          <h2 class="text-3xl font-bold mt-5">Vairāk laika, mazāk papīru, mazāk kļūdu</h2>
+          <ul class="mt-6 space-y-4">
+            <li class="flex gap-3"><span class="text-indigo-500 text-xl">⏱️</span> <span><strong>70% mazāk laika administrācijai</strong> – no datu ievades līdz automātiskām atskaitēm.</span></li>
+            <li class="flex gap-3"><span class="text-indigo-500 text-xl">📱</span> <span><strong>draudzīgs mobilajām ierīcēm</strong> – pārbaudi pārdošanu, pierakstus, krājumus no telefona.</span></li>
+            <li class="flex gap-3"><span class="text-indigo-500 text-xl">🔒</span> <span><strong>droši un vienkārši</strong> – tavi dati paliek tavi, bez sarežģītiem paneļiem.</span></li>
+          </ul>
+        </div>
+        <div class="bg-indigo-50 p-6 rounded-2xl text-slate-700 border border-indigo-100 italic">
+          <p class="text-lg">“Agrāk pavadījām 6 stundas nedēļā rēķiniem un atgādinājumiem. Tagad gandrīz nulle. Cubelligent visu uzstādīja divās dienās.”</p>
+          <div class="flex items-center gap-3 mt-5">
+            <span class="size-10 bg-slate-300 rounded-full flex items-center justify-center text-white font-bold">IL</span>
+            <div>
+              <span class="block font-semibold">Ilze Līce</span>
+              <span class="text-sm text-slate-500">Līces maiznīca</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- kontaktu sadaļa (ar tiešiem kontaktiem) -->
+    <section id="kontakti" class="scroll-mt-24 bg-gradient-to-br from-indigo-600 to-indigo-800 text-white rounded-3xl p-8 md:p-12 shadow-xl">
+      <div class="max-w-3xl mx-auto text-center">
+        <span class="inline-block bg-white/20 text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">📬 sazināsimies</span>
+        <h2 class="text-3xl md:text-4xl font-bold">Gatavs digitalizēt savu uzņēmumu?</h2>
+        <p class="text-indigo-100 text-lg mt-4">Bez spiediena un liekiem terminiem. Palīdzēsim saprast, ko automatizācija nozīmē tieši tev.</p>
+        
+        <!-- kontaktu kartītes -->
+        <div class="grid sm:grid-cols-3 gap-5 mt-10 text-left">
+          <!-- e-pasts -->
+          <div class="bg-white/10 backdrop-blur-sm p-5 rounded-2xl border border-white/20">
+            <span class="text-3xl block mb-2">📧</span>
+            <h3 class="font-semibold text-lg">E-pasts</h3>
+            <p class="text-indigo-100 text-sm mt-1 break-all">info@Cubelligent.lv</p>
+            <p class="text-xs text-indigo-200 mt-2">atbildam 4h laikā</p>
+          </div>
+          <!-- tālrunis / whatsapp -->
+          <div class="bg-white/10 backdrop-blur-sm p-5 rounded-2xl border border-white/20">
+            <span class="text-3xl block mb-2">📞</span>
+            <h3 class="font-semibold text-lg">Zvans / WhatsApp</h3>
+            <p class="text-indigo-100 text-sm mt-1">+371 234 09876</p>
+            <p class="text-xs text-indigo-200 mt-2">P–Pk, 9–18</p>
+          </div>
+          <!-- kalendāra poga -->
+          <div class="bg-white/10 backdrop-blur-sm p-5 rounded-2xl border border-white/20">
+            <span class="text-3xl block mb-2">📆</span>
+            <h3 class="font-semibold text-lg">Rezervē sarunu</h3>
+            <p class="text-indigo-100 text-sm mt-1">15 minūšu iepazīšanās</p>
+            <button id="calendarMockBtn" class="mt-3 text-sm bg-white text-indigo-700 px-4 py-2 rounded-full font-medium hover:bg-indigo-50 transition w-full shadow-sm">
+              izvēlies laiku →
+            </button>
+          </div>
+        </div>
+
+        <!-- ātrā e-pasta forma -->
+        <div class="mt-10 bg-white/5 p-5 rounded-2xl border border-white/15 flex flex-wrap items-center justify-between gap-3">
+          <span class="text-sm text-indigo-100">📋 Vai vienkārši atstāj savu e-pastu – sazināsimies:</span>
+          <form id="quickContactForm" class="flex flex-wrap gap-2 items-center" onsubmit="return handleQuickContact(event)">
+            <input type="email" placeholder="tavs@epasts.lv" required class="px-4 py-2 rounded-full text-slate-800 text-sm w-64 max-w-full border-0 focus:ring-2 focus:ring-indigo-300" id="quickEmail">
+            <button type="submit" class="bg-white text-indigo-700 px-6 py-2 rounded-full text-sm font-semibold hover:bg-indigo-100 transition shadow-sm">paziņot man</button>
+          </form>
+        </div>
+        <p id="formFeedback" class="text-indigo-200 text-sm mt-3"></p>
+      </div>
+    </section>
+
+    <!-- kājene ar kontaktiem -->
+    <footer class="mt-20 text-sm text-slate-500 border-t border-slate-200 pt-8 flex flex-wrap justify-between items-center">
+      <span>© 2025 Cubelligent – mazo uzņēmumu automatizācija un digitalizācija</span>
+      <span class="flex gap-4">
+        <span class="flex items-center gap-1">📧 info@Cubelligent.lv</span>
+        <span class="flex items-center gap-1">📞 +371 234 09876</span>
+      </span>
+    </footer>
+  </main>
+
+  <!-- vienkāršs javascript kontaktfunckijām -->
+  <script>
+    // Ātrās formas atsauksme
+    function handleQuickContact(event) {
+      event.preventDefault();
+      const emailInput = document.getElementById('quickEmail');
+      const feedback = document.getElementById('formFeedback');
+      if (emailInput.value.trim()) {
+        feedback.innerHTML = `✅ Paldies! Rakstīsim uz ${emailInput.value} 24h laikā.`;
+        emailInput.value = '';
+      } else {
+        feedback.innerHTML = '⚠️ lūdzu ievadi derīgu e-pastu.';
+      }
+      setTimeout(() => { feedback.innerHTML = ''; }, 5000);
+      return false;
+    }
+
+    // Kalendāra poga – paziņojums
+    document.getElementById('calendarMockBtn').addEventListener('click', function() {
+      alert('📅 Šeit būtu kalendāra saite. Bet jau tagad vari zvanīt +371 234 09876!');
+    });
+
+    // gluda ritināšana
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const href = this.getAttribute('href');
+        if (href === '#') return;
+        const target = document.querySelector(href);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+  <noscript>Lai pilnvērtīgi lietotu lapu, ieslēdz JavaScript. Visi kontakti ir redzami.</noscript>
+</body>
+</html>
